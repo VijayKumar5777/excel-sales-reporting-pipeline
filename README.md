@@ -40,7 +40,7 @@ Running the script generates two deliverables in `outputs/`:
 
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/YOUR_USERNAME/excel-sales-reporting-pipeline.git](https://github.com/YOUR_USERNAME/excel-sales-reporting-pipeline.git)
+git clone [https://github.com/VijayKumar5777/excel-sales-reporting-pipeline.git](https://github.com/VijayKumar5777/excel-sales-reporting-pipeline.git)
 cd excel-sales-reporting-pipeline
 
 # 2. Create a virtual environment and install dependencies
